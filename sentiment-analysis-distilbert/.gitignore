@@ -1,0 +1,5 @@
+*.csv
+*.pt
+saved_tokenizer/
+.ipynb_checkpoints/
+__pycache__/
