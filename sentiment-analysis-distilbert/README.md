@@ -1,6 +1,6 @@
 # Sentiment Classification with DistilBERT
 
-Fine-tunes `distilbert-base-uncased` to label product reviews as positive (1) or negative (0). M.Tech NLP mini project.
+Fine-tunes `distilbert-base-uncased` to label product reviews as positive (1) or negative (0). 
 
 ## Pipeline
 ```mermaid
